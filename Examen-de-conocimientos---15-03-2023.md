@@ -35,7 +35,7 @@ Resultado:
 
 **3. ¿Qué significa HTML, y cuál es su estructura básica?**
 
-Html es un lenguaje de marcado, es decir que nos permite definir la estructura de nuestro contenido en nuestra pagina web usando las etiquetas.  La estructura básica que tiene es primero la etiqueta <html>,  <head> y por ultimo el <body>.
+Html es un lenguaje de marcado, es decir que nos permite definir la estructura de nuestro contenido en nuestra pagina web usando las etiquetas.  La estructura básica que tiene es primero la etiqueta `<html>,  <head>` y por ultimo el `<body>`.
 
 **4. A partir del siguiente listado filtre los vehículos que tengan una capacidad mayor a 10 y sean de color azul.**
 **let vehiculo = [{"color": "rojo","marca": "bmw","capacidad": 11},{"color": "azul","marca": "fiat","capacidad": 2},{"color": "negro","marca": "hyundai","capacidad": 6},{"color": "amarillo","marca": "jeep","capacidad": 15},{"color": "azul","marca": "citroen","capacidad": 20},{"color": "azul","marca": "renault","capacidad": 12},{"color": "rojo","marca": "ford","capacidad": 4},{"color": "gris","marca": "toyota","capacidad": 8}];**
