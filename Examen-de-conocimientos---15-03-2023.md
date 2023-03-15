@@ -1,4 +1,4 @@
-EJERCICIOS. SOLO PHP Y HTML
+## EJERCICIOS. SOLO PHP Y HTML
 **1. ¿Qué es una API?**
 
 Una API es la interfaz de programación de aplicaciones decir, es la comunicación de diversos aplicaciones para que se comuniquen entre si con el software, por lo que el APi es un intermediario entre dos software para traer como respuesta los datos necesarios.
